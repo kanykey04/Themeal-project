@@ -1,0 +1,21 @@
+.card1 {
+  display: flex;
+  flex-wrap: wrap;       
+  justify-content: center;
+  align-items: center;
+  gap: 15px;              
+  font-size: 20px;
+  margin: 0px 25px;
+}
+
+.azbuka-letter {
+  text-decoration: none;
+  color: #a78d9b;        
+  font-weight: bold;
+  display: inline;       
+}
+
+.azbuka-slash {
+  color: gray;
+  color: #a78d9b;  
+}
